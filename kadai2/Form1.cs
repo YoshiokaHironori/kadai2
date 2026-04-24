@@ -14,7 +14,7 @@ namespace kadai2
         private void button1_Click(object sender, EventArgs e)
         {
             // 入力ボックスに入力があるかどうか確認
-            if (string.IsNullOrEmpty(textBox1.Text))
+            if (string.IsNullOrWhiteSpace(textBox1.Text))
             {
                 // 入力されていない場合
                 label1.Text = "からっぽ";
